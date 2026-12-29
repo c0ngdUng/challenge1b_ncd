@@ -1,0 +1,12 @@
+{
+    auto_https off
+    admin off
+    frankenphp
+}
+
+:{$PORT:8080} {
+    root * /app/public
+    encode zstd gzip
+    header -Server
+    php_server
+}
